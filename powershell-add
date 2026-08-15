@@ -1,0 +1,8 @@
+function Add-Word {
+    param([string]$fr, [string]$en, [string]$ex = "")
+    $path = "vocab.json"
+    $json = Get-Content $path -Raw | ConvertFrom-Json
+    $json += [PSCustomObject]@{ fr = $fr; en = $en; example = $ex }
+    $json | ConvertTo-Json -Depth 5 | Set-Content $path -Encoding UTF8
+    Write-Host "Added: $fr -> $en" -ForegroundColor Green
+}
