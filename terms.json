@@ -88,5 +88,10 @@
         "fr":  "rangs",
         "en":  "rows",
         "example":  ""
+    },
+    {
+        "fr":  "une affiche",
+        "en":  "placard/poster",
+        "example":  ""
     }
 ]
